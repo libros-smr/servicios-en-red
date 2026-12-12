@@ -1,7 +1,5 @@
 # Servicios en red · Libro del alumno
 
-> **Versión en revisión (borrador).** El autor todavía no ha revisado esta versión y puede contener errores. El PDF lleva la marca «BORRADOR · PROHIBIDA SU VENTA».
-
 Libro de texto del módulo profesional **Servicios en red (0227)** del ciclo de grado medio **Sistemas Microinformáticos y Redes (SMR)**.
 
 Autor: Juan Carlos Gómez Colilla · Contacto: juancarlos.gomezcolilla@proton.me
